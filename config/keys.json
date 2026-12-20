@@ -1,0 +1,17 @@
+{
+  "master_key_hex": "00112233445566778899aabbccddeeff",
+  "cas_module_id_hex": "000102030405",
+  "ca_system_id": "0xFFFE",
+  "protocol_number": "0x01",
+  "broadcaster_id": 1,
+  "ecm_pid": "0x0110",
+  "emm_pid": "0x0111",
+  "key_interval_secs": 5.0,
+  "work_key_interval_secs": 60.0,
+  "services": [
+    {
+      "service_id": 999,
+      "entitled": true
+    }
+  ]
+}

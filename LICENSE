@@ -1,0 +1,246 @@
+arib-b61-tools カスタムライセンス（Custom License）
+
+Copyright (c) 2026 m1tore. All rights reserved.
+
+========================================================================
+日本語版（正文）
+========================================================================
+
+第1条（本ソフトウェアの概要及び位置付け）
+本ソフトウェアは、一般社団法人電波産業会（ARIB）が策定した標準規格「デジタル放送におけるアクセス制御方式（第2世代）及びCASプログラムのダウンロード方式」（ARIB STD-B61）並びに関連する標準規格（ARIB STD-B60その他の規格をいう。）の公開仕様に基づき開発されたソフトウェアである。
+2 本ソフトウェアは、一般社団法人電波産業会（ARIB）、放送事業者、CAS事業者その他の団体の公式ソフトウェアではなく、これらによる推奨、公認又は保証を受けたものではない。
+3 本ソフトウェアは、標準規格の理解、技術検証、実験、学習及び研究の用途を想定して提供されるものであり、市販の放送受信機若しくは限定受信モジュールの代替又は商用放送若しくは商用配信サービスの提供を目的として提供されるものではない。
+
+第2条（定義）
+本ライセンスにおいて、次の各号に掲げる用語の意義は、当該各号に定めるところによる。
+(1) 「著作権者」とは、冒頭の著作権表示に記載された権利者（公式配布リポジトリ（https://github.com/m1tore/arib-b61-tools）の所有者をいう。）をいう。
+(2) 「本ソフトウェア」とは、著作権者が公式配布リポジトリその他の方法により提供するソースコード、バイナリ、設定ファイル、ドキュメントその他の一切のファイル及びこれらの複製物をいう。
+(3) 「派生ソフトウェア」とは、本ソフトウェアの全部又は一部の改変、翻訳、翻案、結合又は組込みにより作成されたソフトウェアをいう。
+(4) 「利用者」とは、著作権者及び配布プラットフォームの運営者（当該プラットフォームの提供及び運営に通常付随する行為を行う場合に限る。）を除き、本ソフトウェア又は派生ソフトウェアの閲覧、複製、保存、ビルド、実行、改変その他の利用をするすべての個人及び法人をいう。
+(5) 「配布プラットフォーム」とは、GitHubその他の本ソフトウェア又は派生ソフトウェアの公開又は共有に用いられるコードホスティングサービスその他の基盤をいう。
+
+第3条（本ライセンスへの同意）
+利用者は、本ライセンスに同意しない限り、本ソフトウェア又は派生ソフトウェアの複製、保存、ビルド、実行、改変その他の利用（閲覧のみを除く。）をすることができない。
+2 利用者が、本ソフトウェア又は派生ソフトウェア（その一部を含む。）について、利用者の管理する電子機器内への複製若しくは保存、利用者が管理する配布プラットフォーム上のリポジトリその他の保存領域への複製若しくはフォーク又はその他の方法による利用（閲覧のみを除く。）を行ったときは、本ライセンスのすべての条項に同意したものとみなす。
+
+第4条（許可される利用）
+利用者は、次条各号に掲げる行為を除き、本ソフトウェアの全部又は一部に関し、次に掲げる行為をすることができる。
+(1) 閲覧及び使用（学習、研究、検証、業務その他の目的による使用を含む。）
+(2) 利用者の管理する電子機器への複製、ビルド及び実行
+(3) 検証、修正その他の目的による改変及び派生ソフトウェアの作成
+(4) 本ソフトウェア又は派生ソフトウェアの再配布（著作権表示及び本ライセンスの添付を要する。）並びに配布プラットフォーム上におけるフォーク
+
+第5条（禁止事項）
+利用者は、本ソフトウェアの全部若しくは一部又は派生ソフトウェアに関し、次に掲げる行為をしてはならない。
+(1) 著作権者の許諾のない本ソフトウェア又は派生ソフトウェアの販売その他の有償頒布又は有償貸与
+(2) 不正競争防止法第2条第8項に規定する技術的制限手段（営業上用いられているものに限る。）の効果を妨げることによる影像の視聴、音の聴取、プログラムの実行、情報の処理若しくは記録又はこれらを目的とする不正な利用若しくは提供（法令上許容される試験若しくは研究又は正当な権限に基づく互換性の検証その他の適法な検証を除く。）
+(3) 本ソフトウェア又は派生ソフトウェアに含まれる著作権表示又は本ライセンス（その一部を含む。）の削除又は改変
+(4) 前三号に掲げるもののほか、著作権法、不正競争防止法、放送法、電波法その他の法令に違反する行為
+
+第6条（利用許諾の失効及び削除義務）
+利用者が前条各号のいずれかに該当する行為その他本ライセンスの条項に違反する行為をしたときは、第4条の規定による利用許諾は、通知その他の手続を要せず当然に効力を失う。
+2 利用者は、次の各号に掲げる時においては、遅滞なく、本ソフトウェアの全部及び派生ソフトウェアのうち本ソフトウェアに由来する部分（当該部分を分離することができない場合にあっては、その分離不能な範囲とする。）を利用者の管理する電子機器、配布プラットフォーム上のリポジトリその他のすべての保存領域から削除しなければならない。
+(1) 前項の規定により利用許諾が効力を失った時
+(2) 前項の規定による利用許諾の失効に関し、著作権者から利用の停止又は削除の通知を受けた時
+(3) 著作権者が、特定の利用者又は一定の利用者集団について前項の規定により利用許諾が失効した旨の告知をした時から相当の期間が経過した時
+
+第7条（権利の帰属及び特許権等の取扱い）
+本ソフトウェア（派生ソフトウェアに含まれる本ソフトウェアに由来する部分を含む。）に関する一切の著作権その他の知的財産権（依存ライブラリ、標準規格文書、第3項に規定する提供物その他の第三者に権利が帰属するものを除く。）は、著作権者に帰属する。
+2 本ライセンスは、第4条の規定により明示的に許諾された範囲を除き、利用者に対するいかなる権利の譲渡又は許諾も行うものではない。
+3 利用者から公式配布リポジトリに対して提供されたソースコード、ドキュメントその他の変更又は追加（以下「提供物」という。）が公式配布リポジトリに採用されたときは、利用者は、著作権者に対し、提供物について、地域及び期間の制限なく、無償、取消不能かつ非独占的に、複製、改変、翻案、公衆送信、頒布、販売、再許諾（本ライセンス以外の条件による許諾を含む。）その他の一切の利用（著作権法第27条及び第28条に規定する権利の行使を含む。）をする権利を許諾するものとし、著作権者及び著作権者の指定する者に対し著作者人格権を行使しないものとする。
+4 本ライセンスは、著作権者又は第三者が保有する特許権、実用新案権その他の知的財産権（ARIB STD-B60、ARIB STD-B61その他の標準規格に係る標準必須特許を含む。）について、明示的であるか黙示的であるかを問わず、いかなる実施許諾も付与するものではない。本ソフトウェア又は派生ソフトウェアの利用（業務利用、商用利用、再配布、製品又はサービスへの組込み等を含む。）に当たり第三者の特許権その他の権利の実施許諾が必要となる場合には、利用者自身の責任及び費用において当該許諾を取得するものとする。
+
+第8条（無保証及び免責）
+本ソフトウェアは現状有姿で提供されるものとし、著作権者は、本ソフトウェアに契約不適合（品質、性能、正確性、完全性、特定目的への適合性、動作の継続性及び第三者の権利の非侵害に関する事項を含む。）がないことについて、一切の保証をしない。
+2 著作権者は、法令により免責が認められない場合を除き、本ソフトウェア又は派生ソフトウェアの利用、改変又は利用不能に起因して利用者に生じた損害（通常損害、特別損害及び逸失利益を含む。）について、一切の責任を負わない。
+3 著作権者は、本ソフトウェアの利用者（派生ソフトウェアの配布者を含む。）相互間又は利用者と第三者との間に生じた紛争について、一切の責任を負わない。
+
+第9条（分離可能性）
+本ライセンスのいずれかの条項又はその一部が法令により無効と判断された場合であっても、当該無効とされた部分以外の条項は、なお効力を有するものとする。
+
+第10条（準拠法及び合意管轄）
+本ライセンスの解釈及び適用については、日本法を準拠法とする。
+2 本ライセンス又は本ソフトウェアに関する一切の紛争（国際裁判管轄を含む。）については、法令に別段の定めがある場合を除き、東京地方裁判所を第一審の専属的合意管轄裁判所とする。
+
+第11条（正文）
+本ライセンスの正文は、日本語とする。
+2 以下に記載する英語版は参考訳であり、日本語版と英語版との間に解釈の相違が生じたときは、日本語版が優先するものとする。
+
+========================================================================
+English Version (Reference Translation)
+========================================================================
+
+Note: This English version is provided for reference purposes only.
+In the event of any discrepancy in interpretation between the Japanese
+version and this English version, the Japanese version shall prevail.
+
+Article 1 (Overview and Status of the Software)
+This Software has been developed based on the publicly available
+specifications of the standard "Access Control System (2nd Generation)
+and Download System of CAS Program for Digital Broadcasting" (ARIB
+STD-B61) and related standards (meaning ARIB STD-B60 and other related
+standards) established by the Association of Radio Industries and
+Businesses (ARIB).
+2. This Software is not an official software of ARIB, any broadcaster,
+any CAS operator, or any other organization, nor is it endorsed,
+certified, or warranted by any of them.
+3. This Software is provided for purposes such as understanding the
+standards, technical verification, experimentation, learning, and
+research, and is not provided as a replacement for commercial broadcast
+receivers or conditional access modules, nor for the purpose of
+providing commercial broadcasting or commercial distribution services.
+
+Article 2 (Definitions)
+In this License, the following terms shall have the meanings set forth
+below:
+(1) "Copyright Holder" means the rights holder stated in the copyright
+    notice at the beginning of this License (meaning the owner of the
+    official distribution repository at
+    https://github.com/m1tore/arib-b61-tools).
+(2) "Software" means the source code, binaries, configuration files,
+    documentation, and all other files provided by the Copyright Holder
+    through the official distribution repository or by other means, as
+    well as any copies thereof.
+(3) "Derivative Software" means software created through modification,
+    translation, adaptation, combination, or incorporation of all or
+    part of the Software.
+(4) "User" means any individual or legal entity, other than the
+    Copyright Holder and the operator of a Distribution Platform
+    (limited to acts ordinarily incidental to providing and operating
+    such platform), who engages in viewing, copying, storing, building,
+    executing, modifying, or other use of the Software or Derivative
+    Software.
+(5) "Distribution Platform" means GitHub or any other code hosting
+    service or platform used for the publication or sharing of the
+    Software or Derivative Software.
+
+Article 3 (Agreement to this License)
+No User may engage in copying, storing, building, executing, modifying,
+or other use (excluding viewing only) of the Software or Derivative
+Software without agreeing to this License.
+2. When a User engages in copying or storage onto an electronic device
+under the User's control, copying or forking onto a User-managed
+repository or other storage area on a Distribution Platform, or use by
+any other means (excluding viewing only) with respect to the Software
+or Derivative Software (including any part thereof), the User shall be
+deemed to have agreed to all provisions of this License.
+
+Article 4 (Permitted Uses)
+Except for the acts listed in the items of the following Article, a
+User may perform the following acts with respect to all or part of the
+Software:
+(1) Viewing and use (including use for learning, research,
+    verification, business, or other purposes);
+(2) Copying, building, and execution on electronic devices under the
+    User's control;
+(3) Modification and creation of Derivative Software for verification,
+    fixes, or other purposes; and
+(4) Redistribution of the Software or Derivative Software (requiring
+    attachment of the copyright notice and this License) and forking on
+    a Distribution Platform.
+
+Article 5 (Prohibited Acts)
+No User shall perform any of the following acts with respect to all or
+part of the Software or Derivative Software:
+(1) Sale or other paid distribution or paid lending of the Software or
+    Derivative Software without the permission of the Copyright Holder;
+(2) Viewing of images, listening to audio, execution of programs,
+    processing of information, or recording by impairing the effect of
+    technological restriction measures (limited to those used in
+    business) stipulated in Article 2, paragraph (8) of the Unfair
+    Competition Prevention Act of Japan, or unauthorized use or
+    provision for the purpose of any of the foregoing (excluding
+    testing or research permitted by law, or compatibility verification
+    based on legitimate authority and other lawful verification);
+(3) Deletion or alteration of the copyright notice or this License
+    (including any part thereof) included in the Software or Derivative
+    Software; or
+(4) In addition to the acts listed in the preceding three items, any
+    act that violates the Copyright Act, the Unfair Competition
+    Prevention Act, the Broadcast Act, the Radio Act, or any other
+    laws or regulations.
+
+Article 6 (Loss of Effect of License and Obligation to Delete)
+When a User performs an act falling under any item of the preceding
+Article or any other act in breach of the provisions of this License,
+the license granted under Article 4 shall automatically lose effect
+without requiring notice or any other procedure.
+2. A User shall, without delay, delete all of the Software and the
+parts of Derivative Software derived from the Software (or, where such
+parts cannot be separated, the inseparable scope thereof) from
+electronic devices under the User's control, repositories on
+Distribution Platforms, and all other storage areas at any of the
+following times:
+(1) When the license has lost effect pursuant to the preceding
+    paragraph;
+(2) When the User receives notice of suspension of use or deletion from
+    the Copyright Holder regarding the loss of effect of the license
+    under the preceding paragraph; or
+(3) When a reasonable period has elapsed from the time the Copyright
+    Holder makes an announcement that the license for a
+    specific User or a certain group of Users has lost effect pursuant
+    to the preceding paragraph.
+
+Article 7 (Ownership of Rights and Treatment of Patent Rights, etc.)
+All copyrights and other intellectual property rights (excluding rights
+in dependent libraries, standard specification documents, Submissions
+stipulated in paragraph 3, and any other materials whose rights belong
+to third parties) in and to the Software (including parts of Derivative
+Software derived from the Software) belong to the Copyright Holder.
+2. Except to the extent expressly granted under Article 4, this License
+does not effect any transfer or grant of any rights to the User.
+3. When source code, documentation, or any other modification or
+addition submitted by a User to the official distribution repository
+(hereinafter referred to as "Submissions") is accepted into the
+official distribution repository, the User hereby grants to the
+Copyright Holder a royalty-free, irrevocable, non-exclusive license,
+without territorial or temporal limitation, to engage in reproduction,
+modification, adaptation, public transmission, distribution, sale,
+sublicensing (including licensing under terms other than this License),
+and any other use of the Submissions (including the exercise of rights
+stipulated in Articles 27 and 28 of the Copyright Act of Japan), and
+shall not exercise moral rights against the Copyright Holder or any
+person designated by the Copyright Holder.
+4. This License does not grant, whether expressly or impliedly, any
+license under any patent rights, utility model rights, or other
+intellectual property rights held by the Copyright Holder or any third
+party (including standard-essential patents relating to ARIB STD-B60,
+ARIB STD-B61, or other standards). If a license under any third-party
+patent rights or other rights is required for the use of the Software
+or Derivative Software (including business use, commercial use,
+redistribution, or incorporation into products or services), the User
+shall obtain such license at the User's own responsibility and expense.
+
+Article 8 (No Warranty and Disclaimer of Liability)
+THIS SOFTWARE IS PROVIDED "AS IS", AND THE COPYRIGHT HOLDER MAKES NO
+WARRANTIES WHATSOEVER REGARDING THE ABSENCE OF ANY NON-CONFORMITY WITH
+CONTRACT (INCLUDING MATTERS CONCERNING QUALITY, PERFORMANCE, ACCURACY,
+COMPLETENESS, FITNESS FOR A PARTICULAR PURPOSE, CONTINUITY OF
+OPERATION, AND NON-INFRINGEMENT OF THIRD-PARTY RIGHTS).
+2. Except where exemption from liability is not permitted by law, the
+Copyright Holder shall not be liable for any damages (including
+ordinary damages, special damages, and lost profits) incurred by a User
+arising from the use, modification, or inability to use the Software or
+Derivative Software.
+3. The Copyright Holder shall not be liable for any disputes arising
+between Users of the Software (including distributors of Derivative
+Software) or between a User and any third party.
+
+Article 9 (Severability)
+Even if any provision of this License, or part thereof, is held to be
+invalid under law, the provisions other than the part held to be
+invalid shall remain in full force and effect.
+
+Article 10 (Governing Law and Agreed Jurisdiction)
+The interpretation and application of this License shall be governed by
+the laws of Japan.
+2. Except as otherwise provided by law, the Tokyo District Court shall
+have exclusive agreed jurisdiction as the court of first instance over
+any and all disputes (including international jurisdiction) concerning
+this License or the Software.
+
+Article 11 (Governing Language)
+The governing language of this License is Japanese.
+2. This English version is a reference translation, and in the event of
+any discrepancy in interpretation between the Japanese version and this
+English version, the Japanese version shall prevail.
